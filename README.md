@@ -1,3 +1,5 @@
+[![Alphadyn repository preview](./social-preview.png)](https://github.com/alphadyn/alphadyn)
+
 # Alphadyn
 
 Alphadyn brings together independent software projects, interactive tools, and AI-powered experiences.
