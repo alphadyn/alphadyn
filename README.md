@@ -1,15 +1,29 @@
-[![Alphadyn](./social-preview.png)](https://alphadyn.github.io/apps/)
+[![Alphadyn](./social-preview.png)](https://alphadyn.com/)
 
 # Alphadyn
 
-Explore Alphadyn's featured AI apps and assistants.
+Alphadyn brings together independent software projects, interactive tools, and AI-powered experiences.
 
-## Get Involved
+## Projects
 
-- [Browse the featured Alphadyn apps](https://alphadyn.github.io/apps/)
-- [Explore featured Alphadyn AI](https://alphadyn.github.io/ai/)
-- [Chat with Alphadyn Assistant](https://alphadyn.github.io/ai/assistant/) to explore featured apps and learn how they're built
-- [Visit Alphadyn](https://alphadyn.com/) to learn more
+### Alphadyn Apps
+
+A portfolio of 20 independent projects, including interactive demos, data visualizations, browser apps, and Python utilities. Projects range from market and fund analysis tools to media workspaces, productivity apps, and creative experiments.
+
+- [Explore the app catalog](https://alphadyn.github.io/apps/)
+- [View the apps repository](https://github.com/alphadyn/apps)
+
+### Alphadyn AI
+
+A collection of browser-based experiences for exploring Alphadyn's tools and discovering public media. The Assistant helps visitors learn about featured apps; Media Discovery searches supported video, audio, and radio catalogs and lets visitors save favorites in their browser.
+
+- [Explore Alphadyn AI](https://alphadyn.github.io/ai/)
+
+### Alphadyn
+
+Alphadyn helps organizations align technology strategy with business goals, build reliable software, and adopt AI thoughtfully.
+
+- [Visit alphadyn.com](https://alphadyn.com/)
 
 ## License
 
